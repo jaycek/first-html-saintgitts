@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Html Page</title>
+    <!-- Inter font from Google font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <style>
+        /* Internal styling */
+        h1{
+           padding:20px; 
+           border:2px solid blue;
+        }
+    </style>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <!-- Inline style -->
+        <h1 style="color: #018790;background-color: #FF9393;">Welcome to SaintGitts - HTML session</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2 class="sub-text">Important HTML tags</h2>
+        <article>
+            <section>
+                <p id="main-para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, ad repellendus? Corrupti, corporis officiis. Officia nesciunt nemo iste debitis cum ratione consectetur perspiciatis possimus? Ab nemo asperiores hic assumenda ratione?</p>
+              
+                <!-- Unordered list -->
+                <ul>
+                    <li>header</li>
+                    <li>footer</li>
+                    <li>nav</li>
+                </ul>
+
+                <ol>
+                    <li>aside</li>
+                    <li>main</li>
+                    <li>figure</li>
+                    <li>article</li>
+                </ol>
+            </section>
+            <figure>
+                <img src="https://images.pexels.com/photos/56866/garden-rose-red-pink-56866.jpeg?cs=srgb&dl=pexels-pixabay-56866.jpg&fm=jpg" alt="" width="500">
+                <figcaption>Beautiful red rose</figcaption>
+            </figure>
+
+             <figure>
+                <img src="images/pexels-jonaskakaroto-736230.jpg" alt="" width="500">
+                <figcaption>Beautiful pink rose</figcaption>
+            </figure>
+        </article>
+
+        <article>
+            <h2 class="sub-text">Useful links</h2>
+            <section>
+                <ul>
+                    <li><a href="https://www.google.com/" target="_blank" >Google home page </a></li>
+                    <br>
+                    
+                    <a href="https://www.google.com/" target="_blank"><img src="images/logo.jpg" alt=""></a>
+                    
+                </ul>
+            </section>
+        </article>
+
+        <article>
+            <form >
+                <h3>Registration form</h3>
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required >
+                </div>
+                 <br>
+
+                  <div>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" required >
+                </div>
+                 <br>
+
+                   <p>
+                        <label for="event-type">Event Type:</label><br>
+                        <select id="event-type" name="event-type">
+                            <option value="" disabled selected>Select an event type</option>
+                            <option value="conference">Conference</option>
+                            <option value="workshop">Workshop</option>
+                            <option value="webinar">Webinar</option>
+                        </select>
+                </p>
+                <br>
+            <fieldset>
+                <legend>T-shirt Size:</legend>
+                <p>
+                    <input type="radio" id="size-s" name="tshirt-size" value="s">
+                    <label for="size-s">S</label>
+                </p>
+                <p>
+                    <input type="radio" id="size-m" name="tshirt-size" value="m">
+                    <label for="size-m">M</label>
+                </p>
+                <p>
+                    <input type="radio" id="size-l" name="tshirt-size" value="l">
+                    <label for="size-l">L</label>
+                </p>
+                <p>
+                    <input type="radio" id="size-xl" name="tshirt-size" value="xl">
+                    <label for="size-xl">XL</label>
+                </p>
+            </fieldset>
+
+                <button type="submit">Submit</button>
+            </form>
+        </article>
+        
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-primary:#3B82F6;
+    --color-text:#1F2937;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+.sub-text{
+    text-decoration: underline;
+    font-style: italic;
+    text-align: center;
+    color: crimson;
+}
+
+#main-para{
+    line-height:1.7 ;
+    font-size:24px ;
+}
+
+ul li{
+    margin-left:20px;
+    text-decoration: underline;
+
+}
+ol li{
+    margin-left:20px;
+    text-decoration: underline;
+    
+}
+
+img{
+    border-radius: 24px;
+}
+
+nav ul{
+    display:flex;
+    flex-direction: row;
+    gap:40px;
+    list-style: none;
+   
+}
+
+nav ul li a{
+  text-decoration: none;
+ color:var(--color-text);
+}
